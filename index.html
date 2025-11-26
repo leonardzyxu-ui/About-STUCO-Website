@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About This Project</title>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Styles for Dark Blue "Hub" Theme -->
+    <style>
+        /* Base Dark Theme and Font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0e27; 
+            color: #e5e7eb; /* Light text for contrast */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Card Background (Now dark) */
+        .card {
+            background-color: #1a1f3a; /* stuco-surface color */
+            border: 1px solid #3b82f6; /* Blue border */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+        }
+
+        /* --- Animated Gradient Text --- */
+        @keyframes animated-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .gradient-text {
+            background-image: linear-gradient(to right, #60a5fa, #3b82f6, #1d4ed8, #3b82f6, #60a5fa); 
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            background-size: 200% auto; 
+            animation: animated-gradient 5s ease-in-out infinite; 
+        }
+        /* --- End Animated Gradient --- */
+
+        /* Consistent Accent Color for Highlights */
+        .accent-text-color {
+            color: #93c5fd; /* Light blue text */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Content Container -->
+    <div class="min-h-screen pb-12">
+
+        <!-- Header -->
+        <header id="main-header" class="py-8 text-center">
+            <!-- UPDATED: Made title bigger -->
+            <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight text-gray-900">
+                <span class="gradient-text">About This Project</span>
+            </h1>
+            <p class="mt-2 text-lg text-gray-300">The story, value, and future of the STUCO Feedback Portal.</p>
+        </header>
+
+        <!-- Content Section -->
+        <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+
+            <div class="card p-8 md:p-12 rounded-xl shadow-lg border">
+                
+                <!-- Section 1: The Problem & Value -->
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold mb-4 border-b border-gray-700 pb-3 text-white">Our Core Value: A Bridge of Trust</h2>
+                    <p class="leading-relaxed text-gray-300">
+                        This project was built to solve a simple but difficult problem: students have valuable feedback but no safe, centralized, and trusted way to share it. Simultaneously, teachers want to improve but often only receive anecdotal comments.
+                        <br><br>
+                        This portal is the bridge. It is built on a core value of <strong class="text-white">trust, accountability, and a genuine desire for continuous improvement</strong>. It ensures students are heard and that teachers are empowered with actionable, constructive insights.
+                    </p>
+                </div>
+
+                <!-- Section 2: Why Me? -->
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold mb-4 border-b border-gray-700 pb-3 text-white">The "Why Me?" - A Unique Intersection</h2>
+                    <p class="leading-relaxed text-gray-300">
+                        This project exists because of a unique intersection of passion and capability. As a STUCO member, I saw this communication gap firsthand. As a developer passionate about coding, prompt engineering, and solving real-world problems with good software, I had the specific technical skills to not just <em class="italic text-white">propose</em> a solution, but to <strong class="text-white">build it from the ground up</strong>.
+                    </p>
+                </div>
+                
+                <!-- Section 3: Technical Details (UPDATED LAYOUT) -->
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold mb-4 border-b border-gray-700 pb-3 text-white">The Build: By the Numbers</h2>
+                    <p class="leading-relaxed text-gray-300 mb-6">
+                        This isn't just a website; it's a full-stack application. While avoiding overly technical jargon, here is a brief statistical summary of the development effort to date:
+                    </p>
+                    <!-- UPDATED: New 2-column grid for the first two items -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-center">
+                        <div class="bg-[#0a0e27] p-6 rounded-lg border border-gray-700">
+                            <div class="text-5xl font-bold text-[#60a5fa]">25+</div>
+                            <div class="text-lg text-gray-400 mt-1">Development Hours</div>
+                        </div>
+                        <div class="bg-[#0a0e27] p-6 rounded-lg border border-gray-700">
+                            <div class="text-5xl font-bold text-[#60a5fa]">2,000+</div>
+                            <div class="text-lg text-gray-400 mt-1">Lines of Code Written</div>
+                        </div>
+                    </div>
+                    <!-- UPDATED: New centered, full-width item for the last one -->
+                    <div class="flex justify-center mt-4 text-center">
+                        <div class="bg-[#0a0e27] p-6 rounded-lg border border-gray-700 w-full md:w-1/2">
+                            <div class="text-5xl font-bold text-[#60a5fa]">4</div>
+                            <div class="text-lg text-gray-400 mt-1">Unique User Interfaces</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 4: Key Findings (REWRITTEN) -->
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold mb-4 border-b border-gray-700 pb-3 text-white">Key Findings During Development</h2>
+                    <ul class="list-disc list-inside space-y-4 text-gray-300">
+                        <li>
+                            <strong class="text-white">Holistic Summarization is Key:</strong> A major discovery was that summaries must be "holistic." The AI's most important job is to re-analyze <em class="italic">all</em> past feedback with each new submission to identify recurring themes, not just list new comments.
+                        </li>
+                        <li>
+                            <strong class="text-white">Single-Model Efficiency:</strong> We found that one efficient AI model (DeepSeek) is powerful enough to handle <em class="italic">both</em> the high-speed toxicity screening on submission and the complex, holistic summarization for teachers, creating a streamlined and cost-effective backend.
+                        </li>
+                        <li>
+                            <strong class="text-white">Human-in-the-Loop is Non-Negotiable:</strong> AI is a tool, not a final decision-maker. The "Retract" function in the Admin Dashboard is a critical feature, proving that all AI-generated content must remain subject to human oversight and judgment.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Section 5: Future Prospect -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-4 border-b border-gray-700 pb-3 text-white">Future Prospect: The "Everything" Portal</h2>
+                    <p class="leading-relaxed text-gray-300">
+                        This feedback system is only the beginning. The long-term vision is to expand this platform into <strong class="text-white">THE</strong> central, unified website for all student-facing services at the school.
+                        <br><br>
+                        A primary future goal is to integrate a powerful <strong class="text-white">AI Chatbot via API</strong>, giving every student free, fast, and secure access to world-class AI for learning, research, and creativity, all managed safely within our own school environment.
+                    </p>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>
